@@ -1,5 +1,8 @@
 ![ASTRAL PLOT — a live GitHub growth instrument with the white-haired avatar at its center](assets/astral-plot-live.svg)
 
+> [!TIP]
+> **How to read ASTRAL PLOT** — Each translucent tower is one real GitHub contribution day from the last 365 days. Height and colour show that day's count, while the flat tiles are days still waiting for future work. The counters, calendar, streaks, repositories and social baseline are read from the live GitHub account and refresh when the data changes.
+
 ## Hi, I'm 星野瑤光 (Stallen). はじめまして。
 
 **Cute outside, hardcore inside.**

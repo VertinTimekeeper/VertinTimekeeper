@@ -247,9 +247,10 @@ def metric_card(
 
 def contribution_plane(stats: dict[str, Any]) -> str:
     """Return the isometric contribution field using one bar per real calendar day."""
-    origin_x, origin_y = 250.0, 478.0
-    ux, uy = 17.5, 6.0
-    vx, vy = -14.5, 5.0
+    # A steeper diagonal (about 28°) gives the year a skyline-like sweep.
+    origin_x, origin_y = 390.0, 345.0
+    ux, uy = 17.0, 9.0
+    vx, vy = -11.5, 4.5
     max_count = max(1, int(stats["peak_day"]))
 
     def point(week: float, weekday: float, z: float = 0.0) -> tuple[float, float]:
@@ -308,9 +309,11 @@ def contribution_plane(stats: dict[str, Any]) -> str:
         t1 = point(week + 1, weekday, height)
         t2 = point(week + 1, weekday + 1, height)
         t3 = point(week, weekday + 1, height)
-        parts.append(polygon([p1, p2, t2, t1], left_color, INK, 1.2))
-        parts.append(polygon([p3, p2, t2, t3], right_color, INK, 1.2))
-        parts.append(polygon([t0, t1, t2, t3], top_color, INK, 1.4))
+        # Translucent faces keep every tower readable when the year gets dense.
+        # Back-to-front painter order plus alpha lets rear edges show through.
+        parts.append(polygon([p1, p2, t2, t1], left_color, INK, 1.35, opacity=0.68))
+        parts.append(polygon([p3, p2, t2, t3], right_color, INK, 1.35, opacity=0.76))
+        parts.append(polygon([t0, t1, t2, t3], top_color, INK, 1.45, opacity=0.88))
         if count == max_count:
             # Mark the real peak day; this number also appears in the HUD.
             cx, cy = (t0[0] + t1[0] + t2[0] + t3[0]) / 4, (t0[1] + t1[1] + t2[1] + t3[1]) / 4
@@ -437,7 +440,7 @@ def build_svg(stats: dict[str, Any], avatar_bytes: bytes, updated_jst: datetime)
         # Footer status strip sits above the far front edge, not over the data.
         f'<g id="footer-note"><rect x="365" y="807" width="767" height="30" rx="15" fill="{CREAM}" stroke="{INK}" stroke-width="2.5"/>',
         mono(382, 827, f"REAL BASELINE · {stats['active_days']} ACTIVE DAYS · LONGEST STREAK {stats['longest_streak']} · STARS {stats['stars']} · FORKS {stats['forks']}", 13, INK, letter_spacing=".25"),
-        mono(1116, 827, f"DATA THROUGH {stamp} JST", 12, VIOLET, text_anchor="end"),
+        mono(1116, 827, "SYNCED DAILY", 12, VIOLET, text_anchor="end"),
         "</g>",
         "</svg>",
     ]
