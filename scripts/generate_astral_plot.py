@@ -329,7 +329,6 @@ def contribution_plane(stats: dict[str, Any]) -> str:
 
 def build_svg(stats: dict[str, Any], avatar_bytes: bytes, updated_jst: datetime) -> str:
     stamp = updated_jst.strftime("%Y.%m.%d")
-    stamp_time = updated_jst.strftime("%H:%M")
     avatar = base64.b64encode(avatar_bytes).decode("ascii")
     contributions = f'{stats["total_contributions"]:,}'
     active_days = f'{stats["active_days"]:02d}'
@@ -438,7 +437,7 @@ def build_svg(stats: dict[str, Any], avatar_bytes: bytes, updated_jst: datetime)
         # Footer status strip sits above the far front edge, not over the data.
         f'<g id="footer-note"><rect x="365" y="807" width="767" height="30" rx="15" fill="{CREAM}" stroke="{INK}" stroke-width="2.5"/>',
         mono(382, 827, f"REAL BASELINE · {stats['active_days']} ACTIVE DAYS · LONGEST STREAK {stats['longest_streak']} · STARS {stats['stars']} · FORKS {stats['forks']}", 13, INK, letter_spacing=".25"),
-        mono(1116, 827, f"UPDATE {stamp_time} JST", 12, VIOLET, text_anchor="end"),
+        mono(1116, 827, f"DATA THROUGH {stamp} JST", 12, VIOLET, text_anchor="end"),
         "</g>",
         "</svg>",
     ]
