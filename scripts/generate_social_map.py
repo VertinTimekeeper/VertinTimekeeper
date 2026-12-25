@@ -91,7 +91,7 @@ def build() -> str:
         planet(155, 140, 57, CYAN, "X", "@stallenzxg", "QUIET DOOR", 38, PINK),
         planet(1125, 140, 61, "#c8b6ff", "Bsky", "@stallenzxg.bsky.social", "QUIET DOOR", 30, CYAN),
         planet(232, 327, 60, ORANGE, "Reddit", "@_Stallen_", "QUIET DOOR", 25, YELLOW),
-        planet(1058, 327, 59, "#ff9eb8", "Steam", "76561199304863205", "QUIET DOOR", 27, MINT),
+        planet(1058, 327, 59, "#ff9eb8", "Steam", "FRIEND CODE 1344597477", "QUIET DOOR", 27, MINT),
         # Bottom hint: this image is the map; Markdown below holds the links.
         f'<rect x="347" y="421" width="586" height="27" rx="13.5" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>',
         text(640, 439, "THE MAP LIVES HERE · THE CLICKABLE LINKS FOLLOW IN MARKDOWN", 12, INK, anchor="middle", extra='letter-spacing=".4"'),
