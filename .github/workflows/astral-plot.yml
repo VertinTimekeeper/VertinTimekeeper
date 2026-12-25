@@ -1,0 +1,57 @@
+name: Update ASTRAL PLOT growth instrument
+
+on:
+  schedule:
+    # 09:17 in Tokyo (00:17 UTC), once a day.
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: astral-plot
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the profile repository
+        uses: actions/checkout@v4
+
+      - name: Render the SVG from live GitHub data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: VertinTimekeeper
+        run: |
+          python3 scripts/generate_astral_plot.py \
+            --login "$PROFILE_LOGIN" \
+            --avatar assets/astral-avatar.jpg \
+            --output assets/astral-plot-live.svg
+
+      - name: Validate the generated image
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import xml.etree.ElementTree as ET
+          p = pathlib.Path("assets/astral-plot-live.svg")
+          root = ET.parse(p).getroot()
+          assert root.attrib.get("viewBox") == "0 0 1280 850"
+          assert not root.findall(".//{http://www.w3.org/2000/svg}script")
+          assert p.stat().st_size < 900_000
+          print(f"validated {p} ({p.stat().st_size} bytes)")
+          PY
+
+      - name: Commit the refreshed instrument
+        run: |
+          if git diff --quiet -- assets/astral-plot-live.svg; then
+            echo "ASTRAL PLOT is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/astral-plot-live.svg
+          git commit -m "chore: refresh Astral Plot from live GitHub data"
+          git push

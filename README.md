@@ -1,4 +1,4 @@
-![ASTRAL PLOT — an original character compass with the white-haired avatar at its center](assets/astral-plot-hero.png)
+![ASTRAL PLOT — a live GitHub growth instrument with the white-haired avatar at its center](assets/astral-plot-live.svg)
 
 ## Hi, I'm 星野瑤光 (Stallen). はじめまして。
 
