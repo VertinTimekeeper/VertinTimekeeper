@@ -1,60 +1,60 @@
-## はじめまして。星野瑤光（Stallen）です。
+## Hi, I'm 星野瑤光 (Stallen). はじめまして。
 
-**かわいくて、本気。**
+**Cute outside, hardcore inside.**
 
-アニメが好きな、ひとりの学部生です。いまはエージェントを使って、現実の困りごとを解く方法を勉強しています。
+Anime-loving undergraduate currently learning how to use Agents to solve practical, real-world problems.
 
 > [!NOTE]
-> 現在は **構想中**。紹介できる完成プロジェクトはまだありません。
+> Current stage: **Ideation · 構想中**. There is no finished public project to show yet.
 
-### いまの現在地
+### Now · いま
 
-- **学んでいること** — エージェントで、現実の課題を解く方法
-- **進めていること** — ブレインストーミングと、自分から動く探索
-- **公開できる制作物** — まだありません
+- **Learning** — Using Agents to work on practical, real-world problems
+- **Building** — Brainstorming and proactive exploration
+- **Public work** — Nothing finished to showcase yet
 
-### すきなもの
+### Favorite things
 
-鹿乃ちゃん、アニメ、VTuber、ACG、J-POP。
+**Kano-chan**, anime, VTubers, ACG, and J-pop.
 
-好きなものは、かわいくて明るいものが多めです。そのぶん、ものづくりには本気で向き合いたいと思っています。
+I tend to like things that are cute and bright. When it comes to making things, I want to be just as serious about the craft.
 
-### このアバターについて
+### Character file
 
-白髪、赤目、丸顔。本人の美学を表すアバターです。
+White hair, red eyes, round face. This avatar is an aesthetic embodiment of the person behind the account.
 
-これから表情や小道具の差分を増やすことはあっても、顔の基本は変えません。所属している組織は表示しません。
+The original face stays the same. Future variants may add expressions or props. Joined organizations stay hidden.
 
-### これから育てていきたいもの
+### What I want to grow
 
-- 草の貢献グラフを、もっと濃くしていく
-- Pull Request を、もっと出す
-- 頭の中のアイデアを、実際に動くプロダクトにする
-- アニメとプログラミングが好きな仲間と出会う
+- Make the contribution graph grow denser
+- Open more pull requests
+- Turn ideas into products that actually run
+- Meet more fellow anime lovers and programmers
 
-いまあるのは、まだスタート地点だけ。次の記録は、実際の行動から増やしていきます。
+Right now, only the starting point is lit. The next entries will come from real work.
 
-### 手元にあるもの
+### Field kit
 
-- スマートフォン — 複数台
-- タブレット — 2台
-- Windows PC — 1台
-- MacBook Air M5 — 1台
-- DJI Pocket 3 — 1台
+- Smartphones — several
+- Tablets — two
+- Windows PC — one
+- MacBook Air M5 — one
+- DJI Pocket 3 — one
 
-### お話ししませんか
+### Say hi · おたより
 
-コメントや Issue は、GitHub がいちばん話しかけやすい場所です。アニメやプログラミングの話をできる仲間を探しています。
+GitHub comments and Issues are the best place to reach me. I'm looking for friends who enjoy anime and programming.
 
-- [GitHub](https://github.com/VertinTimekeeper) — コメント／Issue
-- [Reddit](https://www.reddit.com/user/_Stallen_/) — まだ本格的に運営していません
-- [X](https://x.com/stallenzxg) — まだ本格的に運営していません
-- [Steam](https://steamcommunity.com/profiles/76561199304863205/) — まだ本格的に運営していません
-- [Bluesky](https://bsky.app/profile/stallenzxg.bsky.social) — まだ本格的に運営していません
+- [GitHub](https://github.com/VertinTimekeeper) — comments / Issues
+- [Reddit](https://www.reddit.com/user/_Stallen_/) — not actively operated yet
+- [X](https://x.com/stallenzxg) — not actively operated yet
+- [Steam](https://steamcommunity.com/profiles/76561199304863205/) — not actively operated yet
+- [Bluesky](https://bsky.app/profile/stallenzxg.bsky.social) — not actively operated yet
 
-### 更新ログ
+### Changelog
 
-**v0.0.1 — はじまりの章**  
-ここから始まった。だから、ここから世界と関わることを選んだ。
+**v0.0.1 — The starting point**  
+This is where it started. So this is where I choose to begin engaging with the world.
 
-次の更新は、予定を飾るためではなく、実際に進んだ記録のために。
+The next update will not be decoration for a plan. It will be a record of what actually moved.
