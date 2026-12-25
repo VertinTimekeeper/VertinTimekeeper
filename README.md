@@ -37,7 +37,7 @@ The original face stays the same. Future variants may add expressions or props. 
 - Turn ideas into products that actually run
 - Meet more fellow anime lovers and programmers
 
-Right now, only the starting point is lit. The next entries will come from real work.
+The skyline is still sparse—only real days are lit. Every new tower will come from actual work.
 
 ### Field kit
 
@@ -49,6 +49,8 @@ Right now, only the starting point is lit. The next entries will come from real 
 
 ### Say hi · おたより
 
+![SOCIAL CONSTELLATION — X, Bluesky, Reddit and Steam orbit GitHub](assets/social-constellation.svg)
+
 GitHub comments and Issues are the best place to reach me. I'm looking for friends who enjoy anime and programming.
 
 - [GitHub](https://github.com/VertinTimekeeper) — comments / Issues
@@ -58,6 +60,9 @@ GitHub comments and Issues are the best place to reach me. I'm looking for frien
 - [Bluesky](https://bsky.app/profile/stallenzxg.bsky.social) — not actively operated yet
 
 ### Changelog
+
+**v0.1.0 — ASTRAL PLOT goes live**  
+The profile gained a growth instrument built from real GitHub data. The contribution skyline is still sparse, and it changes only when actual activity changes. The four quiet social doors now have a constellation of their own, while GitHub comments and Issues stay the preferred channel.
 
 **v0.0.1 — The starting point**  
 This is where it started. So this is where I choose to begin engaging with the world.
