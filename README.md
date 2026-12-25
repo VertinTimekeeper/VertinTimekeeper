@@ -1,3 +1,5 @@
+![ASTRAL PLOT — an original character compass with the white-haired avatar at its center](assets/astral-plot-hero.png)
+
 ## Hi, I'm 星野瑤光 (Stallen). はじめまして。
 
 **Cute outside, hardcore inside.**
